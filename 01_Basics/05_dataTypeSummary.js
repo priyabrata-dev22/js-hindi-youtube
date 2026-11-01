@@ -32,3 +32,28 @@ const myFunction = function(){
 }
 
 console.log(typeof scoreValue);
+
+//+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+//  Stack  use on(Primitive), Heap (Non-Primitive)
+
+let myYoutubeName = "priyabrataKarcom"
+
+let anotherName = myYoutubeName;
+anotherName = "shadowcom"
+
+console.log(myYoutubeName);
+console.log(anotherName);
+
+let userOne = {
+
+    email: "user@google.com",
+    upi: "user@ybl"
+}
+
+let userTwo = userOne 
+
+userTwo.email = "priyabrata@.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
